@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #b55fe313 ;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.seccion1{
+    /* Propiedad grid */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    /* espacio entre los cuadros (fr) */
+    gap: 3rem;
+
+    /* margen (espacio al rededor) */
+    padding: 40px;
+}
+
+.texto h1{
+    font-size: 45px;
+    margin-bottom: 35px;
+}
+
+.texto p{
+    color: rgb(69, 69, 69);
+    font-size: 18px;
+    margin-bottom: 35px;
+    font-weight: 600;
+}
+
+.botones{
+    /* Propiedad flex */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 3rem;
+}
+
+.boton{
+    /* altura y anchura de los botones */
+    width: 150px;
+    height: 50px;
+
+    /* quitar el borde */
+    border: 2px solid transparent;
+
+    /* poner borde redondo */
+    border-radius: 10px;
+
+    /* poner el cursor con dedito */
+    cursor: pointer;
+
+    /* negrita (gordito) */
+    font-weight: 600;
+}
+
+#boton1{
+    color: #ffffff;
+    background: #b55fe3;
+    margin-left: 167px;
+}
+
+#boton2{
+    border-color: #b55fe3;
+    background: transparent;
+}
+
+.izq{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.der{
+    display: flex;
+    justify-content: center;
+}
+
+.der img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
